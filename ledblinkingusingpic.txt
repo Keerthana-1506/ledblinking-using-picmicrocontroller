@@ -1,0 +1,13 @@
+#include<xc.h>
+#define_XTAL_FREQ20000000
+void main()
+{
+TRISC=0*00;//PORTC AS O/P
+while(1)
+{
+PORT C=0*FF;//LEDs ON
+delay_ms(500);
+PORT C=0*00;//LEDs OFF
+delay_ms(500);
+}
+
